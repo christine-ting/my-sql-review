@@ -4,7 +4,7 @@
   "description": "Repo for database review lecture",
   "main": "server/index.js",
   "scripts": {
-    "start": "nodemon"
+    "start": "node init && nodemon"
   },
   "author": "Forest",
   "license": "ISC",
